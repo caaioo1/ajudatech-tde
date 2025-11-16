@@ -1,0 +1,30 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+}
+
+.buttons button {
+  font-size: 16px;
+  padding: 10px 18px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  border: 2px solid black;
+  background: white;
+  cursor: pointer;
+}
+
+hr {
+  margin: 30px 0;
+}

@@ -1,0 +1,9 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.me-2 { margin-right: .5rem; }

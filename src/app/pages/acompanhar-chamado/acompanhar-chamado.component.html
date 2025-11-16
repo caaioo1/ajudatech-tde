@@ -1,0 +1,54 @@
+<div class="container mt-5">
+
+  <h2 class="text-center mb-4">Acompanhar Chamado</h2>
+
+  <div class="alert alert-info">
+    Digite o número do chamado que você recebeu ao enviá-lo.
+  </div>
+
+  <div class="mb-4">
+    <label class="form-label fs-5">Número do chamado</label>
+    <input type="text"
+           class="form-control form-control-lg"
+           [(ngModel)]="idBusca"
+           placeholder="Ex: 123456">
+  </div>
+
+  <button class="btn btn-success btn-lg w-100" (click)="buscar()">
+    Consultar
+  </button>
+
+  <!-- MENSAGEM DE ERRO -->
+  <div *ngIf="erro" class="alert alert-danger mt-4 fs-5">
+    {{ erro }}
+  </div>
+
+  <!-- RESULTADO -->
+  <div *ngIf="ticketEncontrado" class="card mt-4 p-4">
+
+  <h4 class="mb-3">Detalhes do Chamado</h4>
+
+  <p><strong>ID:</strong> {{ ticketEncontrado.id }}</p>
+  <p><strong>Nome:</strong> {{ ticketEncontrado.nome }}</p>
+  <p><strong>Telefone:</strong> {{ ticketEncontrado.telefone }}</p>
+  <p><strong>Descrição:</strong> {{ ticketEncontrado.descricao }}</p>
+
+  <p><strong>Status:</strong>
+    <span class="badge bg-primary fs-6">{{ ticketEncontrado.status }}</span>
+  </p>
+
+  <p><strong>Criado em:</strong>
+    {{ ticketEncontrado.criadoEm | date:'dd/MM/yyyy HH:mm' }}
+  </p>
+
+  <div class="mt-4 d-flex gap-3">
+    <button class="btn btn-warning flex-fill" (click)="editar(ticketEncontrado.id)">
+      Editar
+    </button>
+
+    <button class="btn btn-danger flex-fill" (click)="deletar(ticketEncontrado.id)">
+      Excluir
+    </button>
+  </div>
+
+</div>
